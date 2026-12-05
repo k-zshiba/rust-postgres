@@ -1235,7 +1235,7 @@ dependencies = [
 
 [[package]]
 name = "postgres"
-version = "0.19.14"
+version = "0.19.15"
 dependencies = [
  "bytes",
  "criterion",
@@ -1248,7 +1248,7 @@ dependencies = [
 
 [[package]]
 name = "postgres-derive"
-version = "0.4.9"
+version = "0.4.10"
 dependencies = [
  "heck",
  "proc-macro2",
@@ -1291,7 +1291,7 @@ dependencies = [
 
 [[package]]
 name = "postgres-protocol"
-version = "0.6.12"
+version = "0.6.13"
 dependencies = [
  "base64",
  "byteorder",
@@ -1308,7 +1308,7 @@ dependencies = [
 
 [[package]]
 name = "postgres-types"
-version = "0.2.14"
+version = "0.2.15"
 dependencies = [
  "array-init",
  "bit-vec 0.6.3",
@@ -1954,7 +1954,7 @@ dependencies = [
 
 [[package]]
 name = "tokio-postgres"
-version = "0.7.18"
+version = "0.7.19"
 dependencies = [
  "async-trait",
  "bit-vec 0.6.3",
